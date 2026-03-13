@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/21 16:24:45.000.858,=C:\Users\GAMER\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/06 15:16:42.000.343,=C:\Users\GAMER\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/06 15:22:28.000.100,E:\AC\Tech4Delphi\Projeto_Filmes\UnitSplash.dfm=C:\Users\GAMER\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/03/06 15:22:28.000.100,E:\AC\Tech4Delphi\Projeto_Filmes\UnitSplash.pas=C:\Users\GAMER\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/06 15:22:48.000.663,E:\AC\Tech4Delphi\Projeto_Filmes\CineApp.dproj=C:\Users\GAMER\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/03/06 15:24:02.000.678,=E:\AC\Tech4Delphi\Projeto_Filmes\Unit1.pas</Transaction>
+    <Transaction>2026/03/06 15:24:10.000.881,E:\AC\Tech4Delphi\Projeto_Filmes\UnitCatalogo.pas=E:\AC\Tech4Delphi\Projeto_Filmes\Unit1.pas</Transaction>
+    <Transaction>2026/03/06 15:24:10.000.881,E:\AC\Tech4Delphi\Projeto_Filmes\UnitCatalogo.dfm=E:\AC\Tech4Delphi\Projeto_Filmes\Unit1.dfm</Transaction>
+    <Transaction>2026/03/06 15:25:43.000.710,=E:\AC\Tech4Delphi\Projeto_Filmes\Unit2.pas</Transaction>
+    <Transaction>2026/03/06 15:25:47.000.646,E:\AC\Tech4Delphi\Projeto_Filmes\UnitReviews.dfm=E:\AC\Tech4Delphi\Projeto_Filmes\Unit2.dfm</Transaction>
+    <Transaction>2026/03/06 15:25:47.000.646,E:\AC\Tech4Delphi\Projeto_Filmes\UnitReviews.pas=E:\AC\Tech4Delphi\Projeto_Filmes\Unit2.pas</Transaction>
+    <Transaction>2026/03/06 15:30:57.000.630,=E:\AC\Tech4Delphi\Projeto_Filmes\Unit1.pas</Transaction>
+    <Transaction>2026/03/06 15:31:06.000.391,E:\AC\Tech4Delphi\Projeto_Filmes\UnitModelos.pas=E:\AC\Tech4Delphi\Projeto_Filmes\Unit1.pas</Transaction>
+    <Transaction>2026/03/06 15:31:06.000.391,E:\AC\Tech4Delphi\Projeto_Filmes\UnitModelos.dfm=E:\AC\Tech4Delphi\Projeto_Filmes\Unit1.dfm</Transaction>
+    <Transaction>2026/03/06 15:35:27.000.855,=E:\AC\Tech4Delphi\Projeto_Filmes\Unit2.pas</Transaction>
+    <Transaction>2026/03/06 15:35:48.000.240,E:\AC\Tech4Delphi\Projeto_Filmes\UnitServicos.pas=E:\AC\Tech4Delphi\Projeto_Filmes\Unit2.pas</Transaction>
+    <Transaction>2026/03/06 15:35:48.000.240,E:\AC\Tech4Delphi\Projeto_Filmes\UnitServicos.dfm=E:\AC\Tech4Delphi\Projeto_Filmes\Unit2.dfm</Transaction>
+    <Transaction>2026/03/07 16:01:20.000.798,=E:\AC\Tech4Delphi\Projeto_Filmes\Unit3.pas</Transaction>
+    <Transaction>2026/03/07 16:01:34.000.061,E:\AC\Tech4Delphi\Projeto_Filmes\Unit3.dfm=E:\AC\Tech4Delphi\Projeto_Filmes\UnitFilmes.dfm</Transaction>
+    <Transaction>2026/03/07 16:01:34.000.061,E:\AC\Tech4Delphi\Projeto_Filmes\Unit3.pas=E:\AC\Tech4Delphi\Projeto_Filmes\UnitFilmes.pas</Transaction>
+  </Transactions>
+</BorlandProject>
